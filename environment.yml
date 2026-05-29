@@ -1,0 +1,10 @@
+name: khoa_hoc_du_lieu_va_ai
+channels:
+  - defaults
+dependencies:
+  - python=3.14
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - numpy
